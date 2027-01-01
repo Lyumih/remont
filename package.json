@@ -1,6 +1,6 @@
 {
   "name": "remont_app",
-  "version": "0.0.20261231150732",
+  "version": "0.0.20270101153951",
   "exports": {
     "node": {
       "import": "./node.mjs",
